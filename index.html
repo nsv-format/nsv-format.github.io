@@ -843,7 +843,7 @@
       if (result.numRows > 0) dlBtn.style.display = '';
       updateUrlState();
     } catch (e) {
-      resultsContent.innerHTML = `<div class="error-message">${e.message}</div>`;
+      resultsContent.innerHTML = `<div class="error-message">${escapeHtml(e.message)}</div>`;
       lastResult = null;
       lastSql = null;
     } finally {
